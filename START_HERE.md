@@ -13,13 +13,13 @@ A BBC Micro 256-byte demo framework (6502, beebasm). The `kefrens-bars` branch i
 - `256-beeb.asm`: the source (on this branch, the Kefrens bars).
 - `bar-beeb.ssd`, `256-beeb.ssd`, `256beeb`, `barbeeb`: built disc images/binaries (gitignored).
 - `file_id.diz`: release text. `tobot.py`: helper script (untested here).
-- `run.bat`, `jsbeeb.bat`, `runme.url`: run in a local jsbeeb.
+- `jsbeeb.bat`, `runme.url`: leftovers of a local-jsbeeb setup (see Build and run).
 
 ## Build and run
 - `make`: runs `make.bat` (Makefile added 2026-11-22): beebasm (`..\..\Bin\beebasm.exe`) builds `bar-beeb.ssd` (listing in `compile.txt`) and assembles `256-beeb.asm` again without a disc. Works.
 - `make help` lists targets.
-- Run: `run.bat` copies `256-beeb.ssd` into `..\jsbeeb-kieranhj\discs` and opens `runme.url`; `jsbeeb.bat` serves jsbeeb with `python -m http.server`. Note `run.bat` copies `256-beeb.ssd`, while `make.bat` now writes `bar-beeb.ssd`.
-- `jsbeeb.bat` still has the old path `C:\Users\khcon\OneDrive\BEEB\Repos\jsbeeb-kieranhj` (now D:\beeb\mine\jsbeeb-kieranhj). Not changed.
+- Run: jsbeeb-kieranhj, the local jsbeeb clone it used, was deleted on 2026-11-27 (the fork is on GitHub), and `run.bat` with it; open the disc at https://bbc.xania.org or in b2. `make.bat` writes `bar-beeb.ssd`.
+- `jsbeeb.bat` still names the old path `OneDrive\BEEB\Repos\jsbeeb-kieranhj`, which no longer exists.
 
 ## Local changes
 - Untracked: `barbeeb.txt`, one line of text that looks like the 256-byte binary packed into Unicode characters (perhaps from `tobot.py`). The same file is saved on branch `wip/2026-11-tidy` (pushed), the snapshot taken before the move.
@@ -29,4 +29,4 @@ A BBC Micro 256-byte demo framework (6502, beebasm). The `kefrens-bars` branch i
 - Released (LoveByte 2021). No TODO/plan notes found. Decide whether `kefrens-bars` should be merged to master, and whether to keep `barbeeb.txt`.
 
 ## See also
-- README.md (one line). D:\beeb\mine\jsbeeb-kieranhj.
+- README.md (one line).
